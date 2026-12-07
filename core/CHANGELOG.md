@@ -1,5 +1,15 @@
 # @tabler/core
 
+## 1.8.2
+
+### Patch Changes
+
+- 4cd0b74: Fixed oversized `.accordion-button` titles inside headings with a new `--accordion-btn-font-size` variable.
+- 7f20c54: Fixed small, thin `.dropdown-toggle` chevrons with a larger caret, a `1.5px` stroke and more space after the label.
+- fd399cd: Fixed low contrast on upcoming step labels and counters.
+- f6a1c95: Fixed `.table-responsive` letting absolutely positioned content, like `.visually-hidden` labels, widen the page on mobile.
+- 9e0a1c1: Updated the folded sidebar selector in `.navbar-vertical` to a shorter `:not(:hover, :has(:focus-visible))` form.
+
 ## 1.8.1
 
 ### Patch Changes
